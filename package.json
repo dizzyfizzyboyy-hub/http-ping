@@ -1,0 +1,13 @@
+{
+  "name": "http-ping",
+  "version": "1.0.0",
+  "description": "Tiny CLI to check if an HTTP(S) URL is up and report status + latency.",
+  "main": "index.js",
+  "bin": {
+    "http-ping": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT"
+}
